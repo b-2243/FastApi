@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pydantic
+pydantic_core
+typing-inspection
+typing_extensions
+uv
